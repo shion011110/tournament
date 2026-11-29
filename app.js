@@ -1295,9 +1295,11 @@ async function registerGoogleOAuthCredentials() {
         });
         if (registrationError) {
             console.warn("Google OAuth credential registration failed.");
+            showMessage("Google認証情報を保存できませんでした。時間をおいてGoogleでYouTubeを再認証してください。", "error", true);
         }
     } catch (_) {
         console.warn("Google OAuth credential registration failed.");
+        showMessage("Google認証情報の登録を確認できませんでした。時間をおいてGoogleでYouTubeを再認証してください。", "error", true);
     }
 }
 
